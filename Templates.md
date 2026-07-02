@@ -29,16 +29,15 @@ Example:
 - https://...
 
 # Commit Template
-* <type>: <short description>
-
-<html><head></head><body>
-Type | When to use
--- | --
-feat | Add a new feature or functionality
-fix | Fix a bug or incorrect behavior
-refactor | Improve the code without changing its behavior
-docs | Update or add documentation
-test | Add or update tests
-chore | Maintenance tasks (GitHub, Makefile, configuration, CI, etc.)
-
-</body></html>
+```text
+<type> : <short description>
+```
+## Tipos
+| Tipo | Cuándo usarlo |
+|-------|---------------|
+| `feat` | Añadir una nueva funcionalidad. |
+| `fix` | Corregir un error o un comportamiento incorrecto. |
+| `refactor` | Mejorar el código sin modificar su comportamiento. |
+| `docs` | Añadir o actualizar documentación. |
+| `test` | Añadir o modificar pruebas. |
+| `chore` | Tareas de mantenimiento (GitHub, Makefile, configuración, CI, etc.). |
