@@ -4,8 +4,6 @@
 
 Describe the goal of this task.
 
----
-
 #Scope
 
 List what is included in this task.
@@ -13,8 +11,6 @@ List what is included in this task.
 - ...
 - ...
 - ...
-
----
 
 #Acceptance Criteria
 
@@ -24,8 +20,6 @@ The task can be considered complete when:
 - [ ]
 - [ ]
 - [ ]
-
----
 
 #Notes
 
