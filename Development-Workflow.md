@@ -1,3 +1,0 @@
--Plantilla de Issues.
--Reglas del proyecto.
--Convención de commits.
