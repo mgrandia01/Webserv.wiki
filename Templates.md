@@ -32,13 +32,13 @@ Example:
 * <type>: <short description>
 
 <html><head></head><body>
-Type | Cuándo usarlo
+Type | When to use
 -- | --
-feat | Nueva funcionalidad
-fix | Corrección de un error
-refactor | Mejora del código sin cambiar su comportamiento
-docs | Documentación
-test | Tests
-chore | Configuración, GitHub, Makefile, CI, etc.
+feat | Add a new feature or functionality
+fix | Fix a bug or incorrect behavior
+refactor | Improve the code without changing its behavior
+docs | Update or add documentation
+test | Add or update tests
+chore | Maintenance tasks (GitHub, Makefile, configuration, CI, etc.)
 
 </body></html>
