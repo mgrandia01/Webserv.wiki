@@ -29,3 +29,16 @@ Example:
 - https://...
 
 # Commit Template
+* <type>: <short description>
+
+<html><head></head><body>
+Type | Cuándo usarlo
+-- | --
+feat | Nueva funcionalidad
+fix | Corrección de un error
+refactor | Mejora del código sin cambiar su comportamiento
+docs | Documentación
+test | Tests
+chore | Configuración, GitHub, Makefile, CI, etc.
+
+</body></html>
