@@ -1,12 +1,12 @@
 # Issue Template:
 
-Objective
+#Objective
 
 Describe the goal of this task.
 
 ---
 
-Scope
+#Scope
 
 List what is included in this task.
 
@@ -16,7 +16,7 @@ List what is included in this task.
 
 ---
 
-Acceptance Criteria
+#Acceptance Criteria
 
 The task can be considered complete when:
 
@@ -27,7 +27,7 @@ The task can be considered complete when:
 
 ---
 
-Notes
+#Notes
 
 Additional information, references or useful links.
 
