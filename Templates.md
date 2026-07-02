@@ -1,4 +1,4 @@
-#Issue Template:
+# Issue Template:
 
 Objective
 
@@ -34,4 +34,4 @@ Additional information, references or useful links.
 Example:
 - https://...
 
-#Commit Template
+# Commit Template
